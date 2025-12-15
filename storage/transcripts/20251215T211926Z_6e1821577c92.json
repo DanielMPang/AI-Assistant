@@ -1,0 +1,80 @@
+{
+  "id": "20251215T211926Z_6e1821577c92",
+  "created_utc": "20251215T211926Z",
+  "model": "small",
+  "device": "cpu",
+  "compute_type": "int8",
+  "language": "en",
+  "language_probability": 0.9852537512779236,
+  "source_filename": "recording.webm",
+  "stored_audio_path": "storage\\audio\\20251215T211926Z_recording.webm",
+  "audio_sha256": "6e1821577c92124736c75fe01c268133775f019a846daf893e93737908d31506",
+  "text": "Hello, hello, testing testing How are you doing? soft, texas Well pad ST01 Production up kick of 110 barrels Well shut in past two days Maintenance done surrounding pad Comanche ranch 9602 2004 01",
+  "segments": [
+    {
+      "start": 0.62,
+      "end": 2.62,
+      "text": "Hello, hello, testing testing"
+    },
+    {
+      "start": 3.46,
+      "end": 22.07,
+      "text": "How are you doing?"
+    },
+    {
+      "start": 22.07,
+      "end": 23.75,
+      "text": "soft, texas"
+    },
+    {
+      "start": 23.75,
+      "end": 27.1,
+      "text": "Well pad ST01"
+    },
+    {
+      "start": 28.34,
+      "end": 31.46,
+      "text": "Production up kick of 110 barrels"
+    },
+    {
+      "start": 33.18,
+      "end": 44.81,
+      "text": "Well shut in"
+    },
+    {
+      "start": 44.81,
+      "end": 46.81,
+      "text": "past two days"
+    },
+    {
+      "start": 47.65,
+      "end": 54.1,
+      "text": "Maintenance done"
+    },
+    {
+      "start": 54.1,
+      "end": 55.98,
+      "text": "surrounding pad"
+    },
+    {
+      "start": 55.98,
+      "end": 57.98,
+      "text": "Comanche ranch"
+    },
+    {
+      "start": 58.18,
+      "end": 60.18,
+      "text": "9602"
+    },
+    {
+      "start": 60.74,
+      "end": 62.74,
+      "text": "2004"
+    },
+    {
+      "start": 62.74,
+      "end": 64.82,
+      "text": "01"
+    }
+  ]
+}

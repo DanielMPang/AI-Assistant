@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Local Transcribe MVP</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Transcribe</h1>
+
+      <section class="card">
+        <div class="controls">
+          <button id="recBtn" class="rec" type="button" aria-label="Record"></button>
+          <div class="info">
+            <div><span class="k">Status:</span> <span id="status">Idle</span></div>
+            <div><span class="k">Timer:</span> <span id="timer">00:00</span></div>
+            <div><span class="k">Saved:</span> <span id="saved">—</span></div>
+            <div><span class="k">Edits Saved:</span> <span id="editSaved">—</span></div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <input id="file" type="file" accept="audio/*,video/*" hidden />
+        <button id="btn" class="big-red" type="button">Upload File to Transcribe</button>
+        <div class="meta">
+          <div><span class="k">File:</span> <span id="filename">None</span></div>
+        </div>
+
+        <div class="row-actions">
+          <button id="saveBtn" class="btn-secondary" type="button" disabled>Save edits</button>
+          <button id="copyBtn" class="btn-secondary" type="button">Copy</button>
+          <button id="clearBtn" class="btn-secondary danger" type="button">Clear</button>
+        </div>
+
+        <label for="out">Transcript (click to edit)</label>
+        <textarea id="out" rows="12" placeholder="Transcript will appear here..."></textarea>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
